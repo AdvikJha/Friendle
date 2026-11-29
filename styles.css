@@ -272,7 +272,6 @@ button:active{
     font-size: 1.2rem;
     text-align: center;
     letter-spacing: 3px;
-    text-transform: uppercase;
 }
 
 #ChallengeInput:focus {
