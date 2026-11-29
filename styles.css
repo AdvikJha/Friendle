@@ -69,7 +69,7 @@ button:active{
     background-color: #4BC074;
 }
 
-@media (max-width: 415px){
+@media (max-width: 500px){
     .HomePageNavButtons{
         margin: 4px;
         width: 100%;
@@ -147,7 +147,7 @@ button:active{
     border-radius: 7.5px;
 }
 
-@media (max-width: 415px){
+@media (max-width: 500px){
     #GameGrid {
         width: 250px;
     }
