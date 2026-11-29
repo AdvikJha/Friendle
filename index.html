@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title>Friendle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="HomeScreenPopUp">
+        <h1 id="HomePageTitle">Friend<span style="color: #4BC074;">le</span></h1>
+        <h4 id="HomePageAuthor">Developed by Advik Jha</h4>
+        <button onclick="page('unlimited')" id="openUnlimitedButton" class="HomePageNavButtons">Play Unlimited</button>
+        <button onclick="page('sendFriend')" id="openChallengeButton" class="HomePageNavButtons">Challenge a Friend</button>
+        <button onclick="page('enterCode')" id="openCodeButton" class="HomePageNavButtons">Join with a Code</button>
+    </div>
+    <div id="UnlimitedScreenPopUp">
+        <h1 id="UnlimitedPageTitle">Friend<span style="color: #4BC074;">le</span></h1>
+        <div id="GameGrid"></div>
+        <div id="InputGuessBox">
+            <input type="text" id="GuessInput" placeholder="Enter your guess">
+            <button onclick="guess()" id="guessButton">Guess</button>
+        </div>
+    </div>
+    <div id="UnlimitedEndPopUp">
+        <h1 id="UnlimitedResult">You Won!</h1>
+        <h2 id="UnlimitedAnswer">The word was</h1>
+        <button onclick="page('unlimited')" id="playAgainButton">Play Again</button>
+    </div>
+    <div id="SendFriendScreen">
+        <h1>Challenge a Friend</h1>
+        <p>Choose a five-letter word to challenge your friend with.</p>
+
+        <input type="text" id="ChallengeWordInput" maxlength="5"
+            placeholder="Enter your word" autocomplete="off">
+
+        <p id="ChallengeWordError"></p>
+
+        <button id="GenerateCodeButton" onclick="generateChallenge()">
+            Generate Code
+        </button>
+
+        <div id="GeneratedCodeSection">
+            <div id="ChallengeCodeBox">
+                <span id="ChallengeCode"></span>
+            </div>
+            <button id="CopyCodeButton" onclick="copyCode()">Copy Code</button>
+        </div>
+
+        <button class="SecondaryButton" onclick="page('home')">Back to Home</button>
+    </div>
+
+    <div id="EnterCodeScreen">
+        <h1>Join a Challenge</h1>
+        <p>Enter the 10-character code your friend sent you.</p>
+
+        <input type="text" id="ChallengeInput" maxlength="10"
+            placeholder="Enter challenge code" autocomplete="off">
+
+        <p id="CodeError"></p>
+
+        <button id="JoinChallengeButton" onclick="joinChallenge()">Join Challenge</button>
+        <button class="SecondaryButton" onclick="page('home')">Back to Home</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
