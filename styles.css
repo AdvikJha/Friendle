@@ -78,6 +78,9 @@ button:active{
         font-size: 4rem;
         margin-bottom: 0px;
     }
+    #HomeScreenPopUp{
+        max-width: 95vw;
+    }
 }
 
 #UnlimitedScreenPopUp{
@@ -152,7 +155,7 @@ button:active{
         width: 300px;
     }
     #UnlimitedScreenPopUp{
-        max-width: 90vw;
+        max-width: 95vw;
     }
     #UnlimitedPageTitle{
         font-size: 4rem;
